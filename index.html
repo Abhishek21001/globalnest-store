@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="GlobalNest — thoughtful everyday style, original designs and gifts.">
+  <meta name="theme-color" content="#f6f3ed">
+  <title>GlobalNest — Everyday style. Worldwide.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Thoughtful finds for everyday living <span>·</span> Worldwide enquiries welcome</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GlobalNest home"><span class="brand-mark">G</span><span>globalnest</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#faq">FAQs</a></nav>
+    <div class="header-actions">
+      <label class="currency-label" for="currency">Currency</label>
+      <select id="currency" aria-label="Display currency"><option value="USD">USD $</option><option value="GBP">GBP £</option><option value="CAD">CAD $</option><option value="AUD">AUD $</option></select>
+      <button class="cart-button" id="open-cart" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">THE GLOBALNEST EDIT</p><h1>Little things.<br><em>Better days.</em></h1><p class="hero-description">Discover feel-good designs and thoughtful everyday pieces, made to bring a little more personality to your routine.</p><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><p class="hero-note">Original-inspired designs · Made to order where available</p></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85" alt="Minimal lifestyle fashion editorial"><div class="floating-note"><span>✳</span><div><strong>Made for your everyday</strong><small>Find your next favourite</small></div></div></div></section>
+    <section class="trust-strip" aria-label="Store information"><div><span>✳</span> Curated everyday designs</div><div><span>◇</span> Order enquiries worldwide</div><div><span>♡</span> Thoughtful gifting</div></section>
+    <section class="shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your kind of <em>everyday.</em></h2></div><p>Explore our starter collection. Product availability, final prices and delivery estimates are confirmed before an order is accepted.</p></div><div class="filters" role="group" aria-label="Filter products"><button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Apparel">Apparel</button><button class="filter" data-filter="Wall art">Wall art</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Gifts">Gifts</button></div><div class="product-grid" id="product-grid"></div><p class="demo-note">Starter catalogue: these are sample listings and indicative prices, not confirmed supplier quotations. Replace them with products you have verified with your fulfilment provider.</p></section>
+    <section class="story-section" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85" alt="Warm, minimal home interior"></div><div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Good design belongs in <em>everyday life.</em></h2><p>GlobalNest is a new independent concept built around simple designs, useful finds and thoughtful gifts. We're starting small, learning from our community and carefully checking every product before it becomes part of the collection.</p><a href="#shop" class="text-link">Explore the collection ↗</a></div></section>
+    <section class="newsletter"><p class="eyebrow">STAY IN THE LOOP</p><h2>A little note from <em>GlobalNest.</em></h2><p>Questions about a product, shipping or a gift idea? Send us a message and we'll help you check the details.</p><a class="button button-light" id="contact-link" href="#contact">Contact the store</a></section>
+    <section class="faq-section" id="faq"><p class="eyebrow">GOOD TO KNOW</p><h2>Frequently asked <em>questions.</em></h2><details><summary>Where do you ship?</summary><p>We are preparing to serve customers in the USA, UK, Canada and Australia. Shipping availability and delivery estimates depend on the selected product and fulfilment location. Please ask us to confirm before paying.</p></details><details><summary>When will my order arrive?</summary><p>Delivery times vary by product, production location and destination. We will confirm the current estimate before accepting an order. Any delivery estimate shown by a supplier should be checked again at checkout.</p></details><details><summary>Can I return an item?</summary><p>Our final return and refund terms will be provided before launch and before payment. Made-to-order products may have different return rules. Contact us promptly if an item arrives damaged or incorrect.</p></details><details><summary>How do I place an order?</summary><p>Add products to your bag and send an enquiry. We will confirm availability, final price, shipping, taxes where applicable and payment instructions. Your order is not confirmed until we explicitly accept it.</p></details></section>
+    <section class="contact-section" id="contact"><div><p class="eyebrow">LET'S TALK</p><h2>Need a hand? <em>We're here.</em></h2><p>Ask about product options, delivery estimates or a gift. We'll reply as soon as we can.</p></div><a class="button button-dark" id="contact-button" href="#">Message GlobalNest ↗</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>globalnest</span></a><p>Everyday style. Worldwide.</p><div class="footer-links"><a href="#story">Our story</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> GlobalNest. Independent store concept.</small><small class="disclaimer">Prices and product listings are illustrative until verified. No payment is collected on this demo website.</small></footer>
+  <div class="cart-backdrop" id="cart-backdrop"></div><aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="cart-head"><h2>Your bag <span id="drawer-count">(0)</span></h2><button id="close-cart" class="close-button" aria-label="Close bag">×</button></div><div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is waiting for something lovely.</p></div><div class="cart-bottom"><div class="subtotal"><span>Estimated subtotal</span><strong id="subtotal">$0.00</strong></div><p>Shipping, taxes and final availability are confirmed separately.</p><button class="button button-dark full-button" id="checkout">Send order enquiry ↗</button><small>Sending an enquiry does not place or pay for an order.</small></div></aside><div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
