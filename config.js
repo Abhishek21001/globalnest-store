@@ -3,7 +3,7 @@
 // Example format: 14155552671 (do not include +, spaces or dashes).
 // Leave blank until you are ready to receive customer enquiries.
 window.GLOBALNEST_CONFIG = {
-  whatsappNumber: "",
-  storeEmail: "",
+  whatsappNumber: "919686321189",
+  storeEmail: "499is21001@gmail.com",
   brandName: "GlobalNest"
 };
